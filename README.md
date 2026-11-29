@@ -27,39 +27,39 @@ The system helps you by:
 ## 📊 System Screenshots
 
 ### Budget Summary & Variance Analysis
-<img width="1079" height="656" alt="Comparison to Budget Targets" src="./screenshots/Fig2_Budget_Summary_and_Variance_Analysis_s.png" />
+<img width="1079" height="656" alt="Comparison to Budget Targets" src="https://github.com/user-attachments/assets/54aacc9c-0e69-439b-af76-6137655f9b17" />
 
 
 *Monthly budget comparison with actual expenses vs. target budget, highlighting overspending categories*
 
 ### Budget Analysis with Spending Trends
-<img width="1059" height="633" alt="Total   Budget Targets" src="./screenshots/Readme_Extra_01_358c5be4.png" />
+<img width="1059" height="633" alt="Total   Budget Targets" src="https://github.com/user-attachments/assets/ca10a52a-d2a2-4d34-8157-d4583f04f535" />
 
 
 *Detailed spending analysis with color-coded visual indicators for budget adherence*
 
 ### Time Period Data & Financial Ratios
-<img width="1085" height="561" alt="Selected Time Period Data" src="./screenshots/Fig4_Time_period_data_showing_savings_ratio.png" />
+<img width="1085" height="561" alt="Selected Time Period Data" src="https://github.com/user-attachments/assets/f33cf840-b887-402c-bb4b-c00921ff72c5" />
 
 *Comprehensive time-period analysis with expense ratios, savings ratios, and budget targets*
 
 ### Expense Categories Setup
-<img width="762" height="672" alt="Category Setup" src="./screenshots/Readme_Extra_02_bb0f274f.png" />
+<img width="762" height="672" alt="Category Setup" src="https://github.com/user-attachments/assets/86bf7b5b-6950-4e5a-830b-d861c68dad7b" />
 
 *Customizable expense categories with helpful notes showing what each category includes*
 
 ### Dashboard - Wealth Holding Pie Chart
-<img width="1131" height="641" alt="Dashboard " src="./screenshots/Fig1_Personal_Finance_Dashboard_showing_wea.png" />
+<img width="1131" height="641" alt="Dashboard " src="https://github.com/user-attachments/assets/7ca445c4-e12d-4efc-98dd-5033f1cffe4e" />
 
 *Visual wealth distribution across bank accounts, cryptocurrency, and stock holdings*
 
 ### Expense Data Entry Sheet
-<img width="1177" height="642" alt="Expenses" src="./screenshots/Fig3_Expense_Data_Entry_Sheet_showing_daily.png" />
+<img width="1177" height="642" alt="Expenses" src="https://github.com/user-attachments/assets/8dae7536-1d0d-465d-afd4-bfbd2cbceb3e" />
 
 *Daily expense tracking with categorization, store/vendor details, and optional notes*
 
 ### Income Data Entry Sheet
-<img width="1071" height="441" alt="Income " src="./screenshots/Readme_Extra_03_bcda1262.png" />
+<img width="1071" height="441" alt="Income " src="https://github.com/user-attachments/assets/d1e94949-f3c2-46c0-acfb-c401a3cce8fe" />
 
 *Income tracking with source, amount, category and detailed notes for each entry*
 
@@ -758,11 +758,3 @@ This project is available under the MIT License - use it, modify it, share it!
 **💬 Have questions? Open an issue and I'll help you get started!**
 
 **🎯 Start tracking today - your future self will thank you!**
-
-<img width="762" height="672" alt="Readme_Extra_02_bb0f274f" src="https://github.com/user-attachments/assets/86bf7b5b-6950-4e5a-830b-d861c68dad7b" />
-<img width="1059" height="633" alt="Readme_Extra_01_358c5be4" src="https://github.com/user-attachments/assets/ca10a52a-d2a2-4d34-8157-d4583f04f535" />
-<img width="1085" height="561" alt="Fig4_Time_period_data_showing_savings_ratio" src="https://github.com/user-attachments/assets/f33cf840-b887-402c-bb4b-c00921ff72c5" />
-<img width="1177" height="642" alt="Fig3_Expense_Data_Entry_Sheet_showing_daily" src="https://github.com/user-attachments/assets/8dae7536-1d0d-465d-afd4-bfbd2cbceb3e" />
-<img width="1079" height="656" alt="Fig2_Budget_Summary_and_Variance_Analysis_s" src="https://github.com/user-attachments/assets/54aacc9c-0e69-439b-af76-6137655f9b17" />
-<img width="1131" height="641" alt="Fig1_Personal_Finance_Dashboard_showing_wea" src="https://github.com/user-attachments/assets/7ca445c4-e12d-4efc-98dd-5033f1cffe4e" />
-<img width="1071" height="441" alt="Readme_Extra_03_bcda1262" src="https://github.com/user-attachments/assets/d1e94949-f3c2-46c0-acfb-c401a3cce8fe" />
